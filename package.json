@@ -1,0 +1,27 @@
+{
+  "name": "ulke-vize-portali",
+  "version": "1.0.0",
+  "description": "YZM 3219 SOA projesi: Ülke Rehberi ve Sembolik Vize Sorgulama Portalı",
+  "main": "index.js",
+  "scripts": {
+    "soap": "node src/components/visaSoapService.js",
+    "grpc": "node src/components/logGrpcService.js",
+    "api": "node src/service/server.js",
+    "start": "node start-all.js",
+    "db:setup": "node database/setup.js",
+    "db:demo": "node database/demo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.7",
+    "@grpc/proto-loader": "^0.8.1",
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "soap": "^1.14.1"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

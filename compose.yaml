@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: portal_owner
+      POSTGRES_DB: portal
+      POSTGRES_PASSWORD: ${PORTAL_OWNER_PASSWORD:?Kurulum icin npm run db:setup kullanin}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - portal_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U portal_owner -d portal"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  portal_pg:

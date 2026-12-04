@@ -1,0 +1,1177 @@
+{
+  "TR": {
+    "places": [
+      [
+        "Ayasofya",
+        "İstanbul",
+        "Bizans döneminden kalan büyük kubbesi ve yüzyıllara yayılan mimari tarihiyle Sultanahmet’in simgelerinden.",
+        "Hagia_Sophia"
+      ],
+      [
+        "Göreme ve Kapadokya",
+        "Nevşehir",
+        "Tüf kayalara oyulmuş kiliseler, vadiler ve peri bacaları aynı rotada buluşur.",
+        "Göreme"
+      ],
+      [
+        "Efes Antik Kenti",
+        "İzmir",
+        "Celsus Kütüphanesi, antik tiyatro ve mermer caddeler Roma dönemi kent yaşamına ışık tutar.",
+        "Ephesus"
+      ]
+    ],
+    "events": [
+      [
+        "İstanbul Film Festivali",
+        "İstanbul",
+        "2027-04-08",
+        "2027-04-18",
+        "Yerli ve uluslararası film gösterimleri.",
+        "https://film.iksv.org/en/"
+      ]
+    ],
+    "holidays": [
+      [
+        "Cumhuriyet Bayramı",
+        "10-29",
+        "Türkiye Cumhuriyeti’nin ilanının yıl dönümü.",
+        "https://www.mfa.gov.tr/national-days.en.mfa"
+      ],
+      [
+        "Ulusal Egemenlik ve Çocuk Bayramı",
+        "04-23",
+        "Türkiye Büyük Millet Meclisinin açılışının anıldığı ulusal bayram.",
+        "https://www.tbmm.gov.tr/"
+      ]
+    ],
+    "dishes": [
+      [
+        "Mantı",
+        "Kayseri",
+        "Küçük hamur bohçaları kıymayla doldurulur. Üzerine sarımsaklı yoğurt ve biberli tereyağı gezdirilir."
+      ],
+      [
+        "Baklava",
+        "Gaziantep usulü",
+        "İnce yufka katları, Antep fıstığı ve şerbetle hazırlanan tatlı."
+      ]
+    ]
+  },
+  "DE": {
+    "places": [
+      [
+        "Brandenburg Kapısı",
+        "Berlin",
+        "Berlin’in bölünme ve yeniden birleşme tarihini anlatan kent simgesi.",
+        "Brandenburg_Gate"
+      ],
+      [
+        "Neuschwanstein Şatosu",
+        "Bavyera",
+        "II. Ludwig’in Alpler eteğinde yaptırdığı 19. yüzyıl şatosu.",
+        "Neuschwanstein_Castle"
+      ],
+      [
+        "Köln Katedrali",
+        "Köln",
+        "İkiz kuleleriyle Ren kıyısındaki Gotik mimarinin en belirgin örneklerinden.",
+        "Cologne_Cathedral"
+      ]
+    ],
+    "events": [
+      [
+        "Oktoberfest",
+        "Münih",
+        "2027-09-18",
+        "2027-10-03",
+        "Theresienwiese’de geleneksel Bavyera müziği, panayır ve geçitler.",
+        "https://www.oktoberfest.de/en/information/service-for-visitors/faqs-for-wiesn-visitors"
+      ]
+    ],
+    "holidays": [
+      [
+        "Alman Birliği Günü",
+        "10-03",
+        "Almanya’nın yeniden birleşmesinin yıl dönümü.",
+        "https://www.mfa.gov.tr/national-days.en.mfa"
+      ]
+    ],
+    "dishes": [
+      [
+        "Käsespätzle",
+        "Güney Almanya",
+        "Yumuşak hamur parçaları eritilmiş peynir ve kavrulmuş soğanla servis edilir."
+      ],
+      [
+        "Currywurst",
+        "Berlin",
+        "Dilimlenmiş sosisin üzerine körili domates sosu dökülür. Genellikle patates kızartmasıyla yenir."
+      ]
+    ]
+  },
+  "FR": {
+    "places": [
+      [
+        "Eyfel Kulesi",
+        "Paris",
+        "1889 Dünya Sergisi için inşa edilen demir kule, Seine kıyısına tepeden bakar.",
+        "Eiffel_Tower"
+      ],
+      [
+        "Louvre Müzesi",
+        "Paris",
+        "Eski kraliyet sarayında antik çağdan Rönesans’a uzanan koleksiyonlar bulunur.",
+        "Louvre"
+      ],
+      [
+        "Mont-Saint-Michel",
+        "Normandiya",
+        "Gelgitlerle çevresi değişen adanın tepesinde Orta Çağ manastırı yükselir.",
+        "Mont-Saint-Michel"
+      ]
+    ],
+    "events": [
+      [
+        "14 Temmuz kutlama programı",
+        "Fransa geneli",
+        "2027-07-13",
+        "2027-07-13",
+        "Şehre göre değişen kutlamalar, geçitler ve havai fişek gösterileri.",
+        "https://www.france.fr/en/event/bastille-day-14-july/"
+      ]
+    ],
+    "holidays": [
+      [
+        "Fransa Ulusal Bayramı",
+        "07-14",
+        "Yerel programa göre geçit törenleri ve kutlamalar düzenlenir.",
+        "https://www.france.fr/en/event/bastille-day-14-july/"
+      ]
+    ],
+    "dishes": [
+      [
+        "Boeuf bourguignon",
+        "Burgonya",
+        "Dana eti, mantar ve soğanla birlikte kırmızı şarapta ağır ağır pişirilir."
+      ],
+      [
+        "Ratatouille",
+        "Provence",
+        "Patlıcan, kabak, biber ve domatesle yapılan sebze yemeği."
+      ]
+    ]
+  },
+  "JP": {
+    "places": [
+      [
+        "Fushimi Inari Taisha",
+        "Kyoto",
+        "Turuncu torii kapılarının dizildiği patikalar Inari Dağı’na çıkar.",
+        "Fushimi_Inari-taisha"
+      ],
+      [
+        "Himeji Kalesi",
+        "Himeji",
+        "Beyaz duvarları ve katmanlı savunma yollarıyla Japon kale mimarisinin öne çıkan örneği.",
+        "Himeji_Castle"
+      ],
+      [
+        "Hiroşima Barış Anıtı",
+        "Hiroşima",
+        "Barış Parkı’ndaki kubbe ve müze kentin 1945 tarihini anlatır.",
+        "Hiroshima_Peace_Memorial"
+      ]
+    ],
+    "holidays": [
+      [
+        "Kuruluş Günü",
+        "02-11",
+        "Japonya’nın kuruluşunu anan resmî bayram.",
+        "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou/kaku.html"
+      ]
+    ],
+    "dishes": [
+      [
+        "Okonomiyaki",
+        "Osaka ve Hiroşima",
+        "Lahanalı hamur sıcak sacda pişirilir ve özel sosla servis edilir. Hiroşima usulünde malzemeler kat kat dizilir."
+      ],
+      [
+        "Ramen",
+        "Japonya geneli",
+        "Etli veya sebzeli et suyunda sunulan erişte. Soya, miso ve tonkotsu gibi farklı çorba tabanları vardır."
+      ]
+    ],
+    "recurringFestivals": [
+      [
+        "Gion Matsuri · İlk Geçit",
+        "Kyoto",
+        "07-17",
+        "07-17",
+        "Yamahoko adı verilen süslü festival araçlarının geçidi.",
+        "https://kyoto.travel/en/travel-inspiration/gion-matsuri-festival/"
+      ],
+      [
+        "Gion Matsuri · İkinci Geçit",
+        "Kyoto",
+        "07-24",
+        "07-24",
+        "Festivalin ikinci büyük araç geçidi.",
+        "https://kyoto.travel/en/travel-inspiration/gion-matsuri-festival/"
+      ]
+    ]
+  },
+  "GB": {
+    "places": [
+      [
+        "Tower of London",
+        "Londra",
+        "Thames kıyısındaki tarihî kale bir dönem kraliyet sarayı ve hapishane olarak kullanıldı.",
+        "Tower_of_London"
+      ],
+      [
+        "Stonehenge",
+        "Wiltshire",
+        "Tarih öncesinden kalan anıtsal taş çember.",
+        "Stonehenge"
+      ],
+      [
+        "Edinburgh Kalesi",
+        "Edinburgh",
+        "Castle Rock üzerinde kentin eski sokaklarına tepeden bakan kale.",
+        "Edinburgh_Castle"
+      ]
+    ],
+    "dishes": [
+      [
+        "Fish and chips",
+        "Birleşik Krallık geneli",
+        "Hamura bulanıp kızartılan beyaz balık, iri kesilmiş patates kızartmasıyla servis edilir."
+      ],
+      [
+        "Haggis",
+        "İskoçya",
+        "Koyun sakatatı, yulaf ve baharatla yapılan yemek. Genellikle şalgam ve patates püresi eşlik eder."
+      ]
+    ],
+    "holidays": [
+      [
+        "Aziz Andrew Günü",
+        "11-30",
+        "İskoçya’nın ulusal günü. Müzik, dans ve yerel kutlamaların programı şehre göre değişir.",
+        "https://www.visitscotland.com/things-to-do/events/scottish-culture",
+        "İskoçya"
+      ]
+    ],
+    "events": [
+      [
+        "Edinburgh Festival Fringe",
+        "Edinburgh",
+        "2027-08-06",
+        "2027-08-30",
+        "Tiyatro, komedi ve sokak gösterileri şehrin dört bir yanındaki sahnelere yayılır.",
+        "https://www.edfringe.com/plan-your-fringe/plan-your-visit/choosing-shows-and-planning-tips/"
+      ]
+    ]
+  },
+  "US": {
+    "places": [
+      [
+        "Özgürlük Anıtı",
+        "New York",
+        "New York Limanı’ndaki anıt ve yakındaki Ellis Adası göç tarihini anlamak için birlikte gezilebilir.",
+        "Statue_of_Liberty"
+      ],
+      [
+        "Büyük Kanyon",
+        "Arizona",
+        "Colorado Nehri’nin şekillendirdiği kanyon, kenar yürüyüşleri ve seyir noktalarıyla ünlüdür.",
+        "Grand_Canyon"
+      ],
+      [
+        "Independence Hall",
+        "Philadelphia",
+        "Bağımsızlık Bildirgesi ve ABD Anayasası’nın görüşüldüğü tarihî yapı.",
+        "Independence_Hall"
+      ]
+    ],
+    "holidays": [
+      [
+        "Bağımsızlık Günü",
+        "07-04",
+        "ABD Bağımsızlık Bildirgesi’nin kabulünün yıl dönümü.",
+        "https://www.mfa.gov.tr/national-days.en.mfa"
+      ]
+    ],
+    "dishes": [
+      [
+        "Gumbo",
+        "Louisiana",
+        "Koyu kıvamlı et veya deniz ürünü yahnisi. Tarifine göre bamya veya kavrulmuş un karışımı kullanılır."
+      ],
+      [
+        "New England clam chowder",
+        "New England",
+        "Kum midyesi, patates ve kremayla yapılan yoğun kıvamlı çorba."
+      ]
+    ],
+    "events": [
+      [
+        "Mardi Gras Günü",
+        "New Orleans",
+        "2027-02-09",
+        "2027-02-09",
+        "Karnavalın son gününde kostümler, yürüyüşler ve geçitler.",
+        "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/future-mardi-gras-dates/"
+      ]
+    ]
+  },
+  "BR": {
+    "places": [
+      [
+        "Kurtarıcı İsa Heykeli",
+        "Rio de Janeiro",
+        "Corcovado tepesinden şehre ve körfeze bakan anıtsal heykel.",
+        "Christ_the_Redeemer_(statue)"
+      ],
+      [
+        "Iguaçu Şelaleleri",
+        "Paraná",
+        "Arjantin sınırındaki şelaleler millî parkın yürüyüş yollarından izlenebilir.",
+        "Iguazu_Falls"
+      ],
+      [
+        "Pelourinho",
+        "Salvador",
+        "Renkli cepheleri, kiliseleri ve meydanlarıyla Salvador’un tarihî merkezi.",
+        "Pelourinho"
+      ]
+    ],
+    "holidays": [
+      [
+        "Bağımsızlık Günü",
+        "09-07",
+        "Brezilya’nın bağımsızlık ilanının yıl dönümü.",
+        "https://www.mfa.gov.tr/national-days.en.mfa"
+      ]
+    ],
+    "dishes": [
+      [
+        "Feijoada",
+        "Brezilya geneli",
+        "Siyah fasulye ve etle yapılan sulu yemek. Pilav, farofa ve portakal dilimleriyle sunulabilir."
+      ],
+      [
+        "Pão de queijo",
+        "Minas Gerais",
+        "Manyok nişastası ve peynirle yapılan, içi esnek küçük fırın ekmekleri."
+      ]
+    ],
+    "events": [
+      [
+        "Rio Karnavalı · Samba Okulları Geçidi",
+        "Rio de Janeiro",
+        "2027-02-07",
+        "2027-02-09",
+        "Üst kategorideki samba okulları üç gece boyunca Sambódromo’da yarışır.",
+        "https://riotur.rio/editorial/carnaval-2027-ingressos-para-arquibancadas-e-cadeiras-da-sapucai-ja-estao-a-venda/"
+      ]
+    ]
+  },
+  "IT": {
+    "places": [
+      [
+        "Kolezyum",
+        "Roma",
+        "Antik Roma’nın amfitiyatrosu; yakındaki Forum’la birlikte gezilebilir.",
+        "Colosseum"
+      ],
+      [
+        "Pompeii",
+        "Campania",
+        "Vezüv’ün külleri altında korunmuş antik kentin sokakları ve evleri.",
+        "Pompeii"
+      ],
+      [
+        "Floransa Katedrali",
+        "Floransa",
+        "Brunelleschi’nin kubbesi Rönesans mimarisinin simgelerinden biridir.",
+        "Florence_Cathedral"
+      ]
+    ],
+    "events": [
+      [
+        "Venedik Karnavalı",
+        "Venedik",
+        "2027-01-23",
+        "2027-02-09",
+        "Tarihî maskeler, kostümler ve şehir geneline yayılan karnaval etkinlikleri.",
+        "https://carnevale.venezia.it/en/full-program/"
+      ]
+    ],
+    "holidays": [
+      [
+        "Cumhuriyet Bayramı",
+        "06-02",
+        "İtalya’nın cumhuriyet yönetimine geçişinin anıldığı gün.",
+        "https://www.mfa.gov.tr/national-days.en.mfa"
+      ]
+    ],
+    "dishes": [
+      [
+        "Pizza napoletana",
+        "Napoli",
+        "Yüksek ısıda pişirilen, kabarık kenarlı ince tabanlı pizza. Margherita çeşidinde domates, mozzarella ve fesleğen kullanılır."
+      ],
+      [
+        "Tagliatelle al ragù",
+        "Bologna",
+        "Geniş yumurtalı makarna, ağır ateşte pişen kıymalı sosla servis edilir."
+      ]
+    ]
+  },
+  "CN": {
+    "places": [
+      [
+        "Çin Seddi — Mutianyu",
+        "Pekin",
+        "Sur ve gözetleme kuleleri ormanlık tepeler boyunca uzanır.",
+        "Mutianyu"
+      ],
+      [
+        "Yasak Şehir",
+        "Pekin",
+        "Ming ve Qing hanedanlarının saray kompleksi; avlular ve imparatorluk koleksiyonlarıyla gezilebilir.",
+        "Forbidden_City"
+      ],
+      [
+        "Toprak Askerler",
+        "Xi’an",
+        "İlk Çin imparatorunun mezar kompleksi yakınındaki kazılarda ortaya çıkan pişmiş toprak askerler.",
+        "Terracotta_Army"
+      ]
+    ],
+    "holidays": [
+      [
+        "Çin Ulusal Günü",
+        "10-01",
+        "Çin Halk Cumhuriyeti’nin kuruluş yıldönümü.",
+        "https://www.mfa.gov.tr/national-days.en.mfa"
+      ]
+    ],
+    "dishes": [
+      [
+        "Pekin ördeği",
+        "Pekin",
+        "Gevrek derili fırın ördeği ince kreplere sarılır. Yeşil soğan, salatalık ve sosla yenir."
+      ],
+      [
+        "Mapo tofu",
+        "Siçuan",
+        "Tofu, fermente fasulye ezmesi, acı biber ve Siçuan biberiyle pişirilir. Geleneksel tarifte kıyma da kullanılır."
+      ]
+    ],
+    "festivalPreviews": [
+      [
+        "Harbin Buz ve Kar Festivali",
+        "Harbin",
+        "Kış sezonu",
+        "Aydınlatılan buz yapıları ve kar heykelleriyle ünlü etkinlik. Parkların ziyaret tarihleri ayrı açıklanır.",
+        "https://hrbggzy.harbin.gov.cn/zbgg/20261113/9d586d50-3ad3-4d8a-ba50-38ad1b8a6cc4.html"
+      ]
+    ]
+  },
+  "RU": {
+    "places": [
+      [
+        "Kızıl Meydan",
+        "Moskova",
+        "Kremlin duvarları ve Aziz Vasil Katedrali’nin çevrelediği tarihî meydan.",
+        "Red_Square"
+      ],
+      [
+        "Ermitaj Müzesi",
+        "Sankt-Peterburg",
+        "Kışlık Saray ve bitişiğindeki yapılara yayılan sanat koleksiyonları.",
+        "Hermitage_Museum"
+      ],
+      [
+        "Baykal Gölü",
+        "Sibirya",
+        "Kıyı yürüyüşleri, Olhon Adası ve geniş göl manzaralarıyla öne çıkar.",
+        "Lake_Baikal"
+      ]
+    ],
+    "holidays": [
+      [
+        "Rusya Günü",
+        "06-12",
+        "Rusya’nın devlet egemenliği bildirgesinin kabulünün yıl dönümü.",
+        "https://www.mfa.gov.tr/national-days.en.mfa"
+      ]
+    ],
+    "dishes": [
+      [
+        "Pelmeni",
+        "Sibirya ve Rusya geneli",
+        "Et dolgulu, küçük haşlanmış hamur parçaları. Ekşi krema veya tereyağıyla sunulur."
+      ],
+      [
+        "Blini",
+        "Rusya geneli",
+        "İnce krepler tatlı veya tuzlu malzemelerle yenir. Maslenitsa kutlamalarında sık görülür."
+      ]
+    ],
+    "festivalPreviews": [
+      [
+        "Kızıl Yelkenler",
+        "Sankt-Peterburg",
+        "Beyaz Geceler dönemi",
+        "Mezuniyet kutlamasının simgesi, Neva Nehri’ndeki kırmızı yelkenli gemidir.",
+        "https://visit-petersburg.ru/en/event/prazdnik-vypusknikov-peterburgskikh-shkol-alye-parusa-2026/"
+      ]
+    ]
+  },
+  "IR": {
+    "places": [
+      [
+        "Persepolis",
+        "Fars",
+        "Ahameniş dönemine ait tören başkentinin taş kabartmaları ve anıtsal merdivenleri.",
+        "Persepolis"
+      ],
+      [
+        "Nakş-ı Cihan Meydanı",
+        "İsfahan",
+        "Safevi döneminden kalan meydanı camiler, Âli Kapı Sarayı ve çarşı çevreler.",
+        "Naqsh-e_Jahan_Square"
+      ],
+      [
+        "Nasır el-Mülk Camii",
+        "Şiraz",
+        "Renkli vitrayları ve işli çinileriyle tanınan Kaçar dönemi camisi.",
+        "Nasir-ol-Molk_Mosque"
+      ]
+    ],
+    "holidays": [
+      [
+        "İslam Devrimi’nin Yıl Dönümü",
+        "02-11",
+        "İran’ın diplomatik millî günü olarak listelenen tarih.",
+        "https://www.mfa.gov.tr/ulusal-gunler---alfabetik-liste.en.mfa"
+      ]
+    ],
+    "dishes": [
+      [
+        "Ghormeh sabzi",
+        "İran geneli",
+        "Otlar, fasulye, et ve kurutulmuş misket limonuyla yapılan yahni. Yanında pilav sunulur."
+      ],
+      [
+        "Fesenjan",
+        "İran geneli",
+        "Öğütülmüş ceviz ve nar ekşisiyle koyulaştırılan, genellikle tavuklu tatlı-ekşi yahni."
+      ]
+    ],
+    "recurringFestivals": [
+      [
+        "Uluslararası Nevruz Günü",
+        "İran geneli",
+        "03-21",
+        "03-21",
+        "Bahar ve yenilenme geleneği. Bu, uluslararası anma günüdür; İran’daki yerel program ve yılbaşı saati değişebilir.",
+        "https://www.unesco.org/en/days/nowruz"
+      ]
+    ]
+  },
+  "MX": {
+    "places": [
+      [
+        "Chichén Itzá",
+        "Yucatán",
+        "El Castillo piramidi ve top oyunu sahasıyla öne çıkan Maya kenti.",
+        "Chichen_Itza"
+      ],
+      [
+        "Teotihuacán",
+        "Meksika Eyaleti",
+        "Ölüler Yolu boyunca Güneş ve Ay piramitlerine uzanan antik kent.",
+        "Teotihuacan"
+      ],
+      [
+        "Chapultepec Kalesi",
+        "Meksiko",
+        "Tepenin üzerindeki eski kraliyet konutu bugün Ulusal Tarih Müzesi’ne ev sahipliği yapar.",
+        "Chapultepec_Castle"
+      ]
+    ],
+    "holidays": [
+      [
+        "Bağımsızlık Günü",
+        "09-16",
+        "1810’da başlayan bağımsızlık hareketinin anıldığı gün.",
+        "https://www.mfa.gov.tr/national-days.en.mfa"
+      ]
+    ],
+    "dishes": [
+      [
+        "Tacos al pastor",
+        "Meksiko",
+        "Baharatla marine edilen domuz eti dikey şişte pişirilir. Tortilla içinde soğan, kişniş ve ananasla sunulabilir."
+      ],
+      [
+        "Mole poblano",
+        "Puebla",
+        "Kurumuş biber, baharat ve çoğu tarifte çikolata içeren yoğun sos. Tavuk veya hindiyle servis edilebilir."
+      ]
+    ],
+    "recurringFestivals": [
+      [
+        "Día de Muertos",
+        "Meksika geneli",
+        "11-01",
+        "11-02",
+        "Ölen yakınları anmak için adak masaları hazırlanır. Yerel geçit tarihleri şehirden şehre değişir.",
+        "https://visitmexico.com/en/actividad/434/dia-de-los-muertos"
+      ]
+    ]
+  },
+  "ES": {
+    "places": [
+      [
+        "Sagrada Família",
+        "Barselona",
+        "Gaudí’nin doğadan esinlenen sütunları ve renkli vitraylarıyla öne çıkan bazilika.",
+        "Sagrada_Família"
+      ],
+      [
+        "Elhamra Sarayı",
+        "Granada",
+        "Nasrî sarayları, taş işlemeleri ve avlularıyla Endülüs tarihinin önemli yapılarından.",
+        "Alhambra"
+      ],
+      [
+        "Prado Müzesi",
+        "Madrid",
+        "Velázquez, Goya ve Avrupa resim sanatının önemli örneklerini bir araya getirir.",
+        "Museo_del_Prado"
+      ]
+    ],
+    "dishes": [
+      [
+        "Paella valenciana",
+        "Valensiya",
+        "Geniş tavada pişirilen pirinç yemeğinin Valensiya usulünde genellikle tavuk, tavşan eti ve fasulye kullanılır."
+      ],
+      [
+        "Gazpacho",
+        "Endülüs",
+        "Domates, biber, salatalık ve zeytinyağıyla hazırlanan soğuk çorba."
+      ]
+    ],
+    "holidays": [
+      [
+        "İspanya Ulusal Günü",
+        "10-12",
+        "İspanya’nın ulusal günü; Madrid’de resmî törenler düzenlenebilir.",
+        "https://www.mfa.gov.tr/ulusal-gunler---alfabetik-liste.en.mfa"
+      ]
+    ],
+    "festivalPreviews": [
+      [
+        "Festival Luna Mora",
+        "Guaro, Endülüs",
+        "Genellikle eylül",
+        "Mumlarla aydınlatılan sokaklarda Endülüs’ün Arap mirasına odaklanan müzik, pazar ve kültür etkinlikleri.",
+        "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/festival-de-la-luna-mora-de-guaro"
+      ],
+      [
+        "Frigiliana Üç Kültür Festivali",
+        "Frigiliana, Endülüs",
+        "Genellikle ağustos sonu",
+        "Arap, Sefarad ve Hristiyan kültürlerinin yemek, müzik ve tarihine yer veren festival.",
+        "https://frigiliana3culturas.com/"
+      ]
+    ]
+  },
+  "EG": {
+    "places": [
+      [
+        "Gize Piramitleri",
+        "Gize",
+        "Keops, Kefren ve Mikerinos piramitleri Büyük Sfenks ile aynı platoda yer alır.",
+        "Giza_pyramid_complex"
+      ],
+      [
+        "Karnak Tapınakları",
+        "Luksor",
+        "Sütun salonları ve dikilitaşlarıyla geniş bir Antik Mısır tapınak kompleksi.",
+        "Karnak"
+      ],
+      [
+        "Ebu Simbel Tapınakları",
+        "Asvan",
+        "II. Ramses’in kaya tapınakları Nasır Gölü kıyısında yükselir.",
+        "Abu_Simbel"
+      ]
+    ],
+    "dishes": [
+      [
+        "Koshari",
+        "Kahire",
+        "Mercimek, pirinç, makarna ve nohudun üzerine domates sosu ve çıtır soğan eklenir."
+      ],
+      [
+        "Ful medames",
+        "Mısır geneli",
+        "Yavaş pişirilen bakla, limon, kimyon ve yağla tatlandırılır. Kahvaltıda da yenir."
+      ]
+    ],
+    "holidays": [
+      [
+        "Devrim Günü",
+        "07-23",
+        "1952 temmuz devriminin yıl dönümü.",
+        "https://www.mfa.gov.tr/ulusal-gunler---alfabetik-liste.en.mfa"
+      ]
+    ],
+    "recurringFestivals": [
+      [
+        "Ebu Simbel Güneş Kutlaması",
+        "Ebu Simbel",
+        "02-22",
+        "02-22",
+        "Sabah güneşi tapınağın iç bölümündeki heykellere ulaşır.",
+        "https://sis.gov.eg/en/media-center/news/sun-aligns-on-ramses-ii-statute-in-abu-simbel/"
+      ],
+      [
+        "Ebu Simbel Güneş Kutlaması",
+        "Ebu Simbel",
+        "10-22",
+        "10-22",
+        "Tarihî tapınakta yılın ikinci güneş hizalanması gözlenir.",
+        "https://sis.gov.eg/en/media-center/news/sun-aligns-on-ramses-ii-statute-in-abu-simbel/"
+      ]
+    ]
+  },
+  "GR": {
+    "places": [
+      [
+        "Atina Akropolisi",
+        "Atina",
+        "Parthenon ve diğer antik yapılar kente hâkim kayalık tepenin üzerinde bulunur.",
+        "Acropolis_of_Athens"
+      ],
+      [
+        "Delfi Antik Kenti",
+        "Orta Yunanistan",
+        "Apollon Tapınağı ve antik tiyatro Parnassos Dağı’nın yamacında yer alır.",
+        "Delphi"
+      ],
+      [
+        "Meteora Manastırları",
+        "Tesalya",
+        "Kaya kulelerinin tepesine kurulmuş manastırlar ve çevresindeki yürüyüş rotaları.",
+        "Meteora"
+      ]
+    ],
+    "dishes": [
+      [
+        "Musakka",
+        "Yunanistan geneli",
+        "Patlıcan ve kıymalı sos, beşamel katıyla fırınlanır. Bazı tariflerde patates de kullanılır."
+      ],
+      [
+        "Spanakopita",
+        "Yunanistan geneli",
+        "İnce yufkaların arasına ıspanak, otlar ve genellikle feta peyniri konan börek."
+      ]
+    ],
+    "holidays": [
+      [
+        "Bağımsızlık Günü",
+        "03-25",
+        "1821’de başlayan Yunan bağımsızlık mücadelesinin anıldığı gün.",
+        "https://www.mfa.gov.tr/ulusal-gunler---alfabetik-liste.en.mfa"
+      ]
+    ],
+    "festivalPreviews": [
+      [
+        "Atina ve Epidauros Festivali",
+        "Atina ve Epidauros",
+        "Yaz sezonu",
+        "Antik tiyatrolar ve kent sahnelerinde tiyatro, dans ve müzik programı.",
+        "https://www.aefestival.gr/?lang=en"
+      ]
+    ]
+  },
+  "AE": {
+    "places": [
+      [
+        "Şeyh Zayed Ulu Camii",
+        "Abu Dabi",
+        "Beyaz mermer avlusu, kubbeleri ve işlemeleriyle tanınan büyük cami.",
+        "Sheikh_Zayed_Grand_Mosque"
+      ],
+      [
+        "Burç Halife",
+        "Dubai",
+        "Dubai’nin kent silüetini görmek için seyir katları bulunan gökdelen.",
+        "Burj_Khalifa"
+      ],
+      [
+        "El Ayn Vahası",
+        "El Ayn",
+        "Hurma bahçeleri ve geleneksel sulama kanallarıyla kentin tarihî peyzajının bir parçası.",
+        "Al_Ain_Oasis"
+      ]
+    ],
+    "dishes": [
+      [
+        "Machboos",
+        "Emirlik mutfağı",
+        "Et, tavuk veya balıkla sunulan baharatlı pirinç. Kurutulmuş misket limonu belirgin tat verir."
+      ],
+      [
+        "Luqaimat",
+        "Emirlik mutfağı",
+        "Küçük kızarmış hamur topları hurma şurubuyla tatlandırılır, bazen susam serpilir."
+      ]
+    ],
+    "holidays": [
+      [
+        "Birlik Bayramı (Eid Al Etihad)",
+        "12-02",
+        "Birleşik Arap Emirlikleri’nin kuruluşunun anıldığı gün.",
+        "https://u.ae/information-and-services/public-holidays-and-religious-affairs/public-holidays",
+        "Ülke geneli",
+        "12-03"
+      ]
+    ],
+    "events": [
+      [
+        "Dubai Alışveriş Festivali",
+        "Dubai",
+        "2026-12-04",
+        "2027-01-17",
+        "Kentin farklı noktalarında alışveriş etkinlikleri, gösteriler ve aile programları.",
+        "https://www.visitdubai.com/en/festivals-and-events/dsf"
+      ]
+    ]
+  },
+  "SA": {
+    "places": [
+      [
+        "Hegra (Medâin Sâlih)",
+        "El-Ulâ",
+        "Nebatî döneminden kalan kaya mezarları ve yontulmuş cepheleriyle tanınan arkeolojik alan.",
+        "Hegra"
+      ],
+      [
+        "Diriyah At-Turaif",
+        "Riyad yakınları",
+        "Kerpiç yapılar ve dar sokaklardan oluşan tarihî yerleşim.",
+        "At-Turaif_District"
+      ],
+      [
+        "Tarihî Cidde (El-Belad)",
+        "Cidde",
+        "Ahşap kafesli pencereleri ve eski ticaret sokaklarıyla tanınan Kızıldeniz liman mahallesi.",
+        "Al-Balad,_Jeddah"
+      ]
+    ],
+    "dishes": [
+      [
+        "Kabsa",
+        "Suudi Arabistan geneli",
+        "Baharatlı pirinç, tavuk veya kuzu etiyle birlikte büyük bir servis tabağında sunulur."
+      ],
+      [
+        "Jareesh",
+        "Necid",
+        "Kırık buğdayın iyice yumuşayana kadar pişirildiği yemek. Yoğurt veya et kullanılan tarifleri vardır."
+      ]
+    ],
+    "holidays": [
+      [
+        "Suudi Arabistan Millî Günü",
+        "09-23",
+        "Krallığın birleşmesinin yıl dönümü.",
+        "https://www.mfa.gov.tr/ulusal-gunler---alfabetik-liste.en.mfa"
+      ]
+    ],
+    "festivalPreviews": [
+      [
+        "Riyadh Season",
+        "Riyad",
+        "2026–2027 sezonu",
+        "Konserler, sergiler ve farklı etkinlik alanları. Her gösterinin tarihini resmî programdan kontrol et.",
+        "https://www.visitsaudi.com/en/seasons/riyadh-season"
+      ]
+    ]
+  },
+  "KZ": {
+    "places": [
+      [
+        "Hoca Ahmed Yesevî Türbesi",
+        "Türkistan",
+        "Timur döneminden kalan türbe, turkuaz kubbesi ve anıtsal taç kapısıyla öne çıkar.",
+        "Mausoleum_of_Khoja_Ahmed_Yasawi"
+      ],
+      [
+        "Çarın Kanyonu",
+        "Almatı bölgesi",
+        "Kızıl kaya duvarları ve Kale Vadisi yürüyüş rotasıyla tanınan kanyon.",
+        "Charyn_National_Park"
+      ],
+      [
+        "Bayterek Kulesi",
+        "Astana",
+        "Üstündeki küreden başkentin yeni kent merkezine bakılabilen seyir kulesi.",
+        "Baiterek"
+      ]
+    ],
+    "dishes": [
+      [
+        "Beşbarmak",
+        "Kazakistan geneli",
+        "Haşlanmış et, geniş hamur yaprakları ve soğanla servis edilir."
+      ],
+      [
+        "Baursak",
+        "Kazakistan geneli",
+        "Kızartılmış küçük hamur parçaları. Çayla veya ana yemeğin yanında sunulur."
+      ]
+    ],
+    "holidays": [
+      [
+        "Cumhuriyet Bayramı",
+        "10-25",
+        "Kazakistan’ın devlet egemenliği ilanının anıldığı millî bayram.",
+        "https://adilet.zan.kz/eng/docs/Z010000267_"
+      ],
+      [
+        "Bağımsızlık Günü",
+        "12-16",
+        "Kazakistan’ın 1991’de ilan edilen bağımsızlığının yıl dönümü.",
+        "https://www.gov.kz/org/abay-ayagos/press/events/details/35734?lang=en"
+      ]
+    ],
+    "recurringFestivals": [
+      [
+        "Nauryz Meiramy",
+        "Kazakistan geneli",
+        "03-21",
+        "03-23",
+        "Bahar ve yenilenme bayramı. Yerel meydan programları ve geleneksel oyunlar şehirden şehre değişir.",
+        "https://www.gov.kz/article/64578?lang=en"
+      ]
+    ]
+  },
+  "NO": {
+    "places": [
+      [
+        "Bryggen Rıhtımı",
+        "Bergen",
+        "Liman boyunca sıralanan ahşap ticaret evleri Hansa dönemi tarihini yansıtır.",
+        "Bryggen"
+      ],
+      [
+        "Geiranger Fiyordu",
+        "Møre og Romsdal",
+        "Dik yamaçlar, şelaleler ve seyir noktaları boyunca uzanan fiyort.",
+        "Geirangerfjord"
+      ],
+      [
+        "Oslo Opera Binası",
+        "Oslo",
+        "Fiyort kıyısındaki eğimli çatısı yürüyüş ve seyir alanı olarak da kullanılır.",
+        "Oslo_Opera_House"
+      ]
+    ],
+    "dishes": [
+      [
+        "Fårikål",
+        "Norveç geneli",
+        "Koyun eti ve lahananın tane karabiberle birlikte yavaşça pişirildiği sonbahar yemeği."
+      ],
+      [
+        "Brunost",
+        "Norveç geneli",
+        "Peynir altı suyunun kaynatılmasıyla yapılan tatlımsı kahverengi peynir. Ekmek ve waffle üzerinde yenir."
+      ]
+    ],
+    "holidays": [
+      [
+        "Anayasa Günü",
+        "05-17",
+        "1814 anayasasının kabulünün anıldığı gün.",
+        "https://www.mfa.gov.tr/ulusal-gunler---alfabetik-liste.en.mfa"
+      ]
+    ],
+    "events": [
+      [
+        "Bergenfest",
+        "Bergen",
+        "2027-06-09",
+        "2027-06-12",
+        "Bergenhus Kalesi’nde farklı türlerden açık hava konserleri.",
+        "https://www.bergenfest.no/en/"
+      ]
+    ]
+  },
+  "RS": {
+    "places": [
+      [
+        "Belgrad Kalesi ve Kalemegdan",
+        "Belgrad",
+        "Sava ile Tuna’nın birleştiği noktaya bakan kale ve çevresindeki park.",
+        "Belgrade_Fortress"
+      ],
+      [
+        "Petrovaradin Kalesi",
+        "Novi Sad",
+        "Tuna kıyısında, saat kulesiyle tanınan tarihî kale.",
+        "Petrovaradin_Fortress"
+      ],
+      [
+        "Studenica Manastırı",
+        "Kraljevo yakınları",
+        "Beyaz mermer kiliseleri ve Orta Çağ freskleriyle tanınan manastır kompleksi.",
+        "Studenica_Monastery"
+      ]
+    ],
+    "dishes": [
+      [
+        "Ćevapi",
+        "Sırbistan ve Balkanlar",
+        "Izgarada pişirilen küçük kıyma köfteleri. Yassı ekmek ve çiğ soğanla servis edilebilir."
+      ],
+      [
+        "Gibanica",
+        "Sırbistan geneli",
+        "İnce hamur yaprakları, beyaz peynir ve yumurtayla hazırlanan fırın böreği."
+      ]
+    ],
+    "holidays": [
+      [
+        "Devlet Günü (Sretenje)",
+        "02-15",
+        "Sırbistan’da modern devletin gelişimini anan millî gün.",
+        "https://www.mfa.gov.tr/ulusal-gunler---alfabetik-liste.en.mfa"
+      ]
+    ],
+    "festivalPreviews": [
+      [
+        "EXIT Festival",
+        "Novi Sad",
+        "Temmuz 2027",
+        "Organizatör Petrovaradin Kalesi’ne dönüşü duyurdu. Gün ve sahne programı için duyuruyu takip et.",
+        "https://www.exitfest.org/en/next-year-at-the-fortress-exit-is-coming-home"
+      ]
+    ]
+  },
+  "KR": {
+    "places": [
+      [
+        "Gyeongbokgung Sarayı",
+        "Seul",
+        "Joseon hanedanının saray avluları, kapıları ve köşkleri görülebilir.",
+        "Gyeongbokgung"
+      ],
+      [
+        "Bulguksa Tapınağı",
+        "Gyeongju",
+        "Taş pagodaları ve avlularıyla Kore Budist mimarisinin tarihî örneklerinden.",
+        "Bulguksa"
+      ],
+      [
+        "Seongsan Ilchulbong",
+        "Jeju",
+        "Deniz kıyısında, zirvesinden krater ve kıyı manzarası görülen volkanik oluşum.",
+        "Seongsan_Ilchulbong"
+      ]
+    ],
+    "dishes": [
+      [
+        "Bibimbap",
+        "Jeonju ve Güney Kore geneli",
+        "Pirinç, sebzeler, yumurta ve acı biber ezmesi servis sırasında karıştırılır."
+      ],
+      [
+        "Bulgogi",
+        "Güney Kore geneli",
+        "Soya sosu, sarımsak ve şeker gibi malzemelerle marine edilen ince dana dilimleri ızgarada veya tavada pişirilir."
+      ]
+    ],
+    "holidays": [
+      [
+        "Kurtuluş Günü (Gwangbokjeol)",
+        "08-15",
+        "Kore’de Japon sömürge yönetiminin sona ermesinin anıldığı gün.",
+        "https://www.korea.net/Events/Overseas/view?articleId=9256"
+      ]
+    ],
+    "events": [
+      [
+        "Seul Fener Festivali",
+        "Seul",
+        "2026-12-11",
+        "2027-01-31",
+        "Kentin merkezinde ışık ve fener yerleştirmeleri.",
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=219&vcontsId=1595020"
+      ]
+    ]
+  },
+  "AR": {
+    "places": [
+      [
+        "Iguazú Şelaleleri",
+        "Misiones",
+        "Millî parkın yürüyüş yollarıyla farklı seyir noktalarına ulaşılabilir.",
+        "Iguazu_Falls"
+      ],
+      [
+        "Perito Moreno Buzulu",
+        "Santa Cruz",
+        "Los Glaciares Millî Parkı’nda seyir platformlarından izlenebilen buzul.",
+        "Perito_Moreno_Glacier"
+      ],
+      [
+        "Caminito",
+        "Buenos Aires",
+        "La Boca mahallesinde renkli evler ve açık hava sanat eserleriyle tanınan sokak.",
+        "Caminito"
+      ]
+    ],
+    "dishes": [
+      [
+        "Asado",
+        "Arjantin geneli",
+        "Farklı et parçalarının kor üzerinde yavaşça pişirildiği mangal sofrası. Chimichurri sosu eşlik edebilir."
+      ],
+      [
+        "Empanada salteña",
+        "Salta",
+        "Genellikle dana eti, patates ve baharatla doldurulan kapalı hamur işi. Fırında ya da kızartılarak hazırlanır."
+      ]
+    ],
+    "holidays": [
+      [
+        "Mayıs Devrimi Günü",
+        "05-25",
+        "1810’da ilk yerel yönetimin kurulmasını anan millî gün.",
+        "https://www.mfa.gov.tr/ulusal-gunler---alfabetik-liste.en.mfa"
+      ]
+    ],
+    "festivalPreviews": [
+      [
+        "Tango BA Festivali",
+        "Buenos Aires",
+        "2027 programı",
+        "Tango gösterileri ve dans yarışmaları. 2027 elemeleri duyuruldu; şehirdeki ana festivalin tarihlerini belediye programından kontrol et.",
+        "https://buenosaires.gob.ar/tramites/inscripcion-para-tango-buenos-aires-festival-y-mundial-de-baile"
+      ]
+    ]
+  }
+}

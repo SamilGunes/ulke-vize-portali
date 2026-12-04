@@ -1,0 +1,431 @@
+{
+  "TR": {
+    "places": {
+      "Hagia_Sophia": [
+        41.0086,
+        28.9802
+      ],
+      "Göreme": [
+        38.643,
+        34.829
+      ],
+      "Ephesus": [
+        37.9409,
+        27.3419
+      ]
+    },
+    "cities": {
+      "İstanbul": [
+        41.01,
+        28.977
+      ]
+    }
+  },
+  "DE": {
+    "places": {
+      "Brandenburg_Gate": [
+        52.5163,
+        13.3777
+      ],
+      "Neuschwanstein_Castle": [
+        47.5576,
+        10.7498
+      ],
+      "Cologne_Cathedral": [
+        50.9413,
+        6.9583
+      ]
+    },
+    "cities": {
+      "Münih": [
+        48.137,
+        11.576
+      ]
+    }
+  },
+  "FR": {
+    "places": {
+      "Eiffel_Tower": [
+        48.8584,
+        2.2945
+      ],
+      "Louvre": [
+        48.8606,
+        2.3376
+      ],
+      "Mont-Saint-Michel": [
+        48.636,
+        -1.511
+      ]
+    },
+    "cities": {}
+  },
+  "JP": {
+    "places": {
+      "Fushimi_Inari-taisha": [
+        34.9671,
+        135.7727
+      ],
+      "Himeji_Castle": [
+        34.8394,
+        134.6939
+      ],
+      "Hiroshima_Peace_Memorial": [
+        34.3955,
+        132.4536
+      ]
+    },
+    "cities": {
+      "Kyoto": [
+        35.012,
+        135.768
+      ]
+    }
+  },
+  "GB": {
+    "places": {
+      "Tower_of_London": [
+        51.5081,
+        -0.0759
+      ],
+      "Stonehenge": [
+        51.1789,
+        -1.8262
+      ],
+      "Edinburgh_Castle": [
+        55.9486,
+        -3.1999
+      ]
+    },
+    "cities": {
+      "Edinburgh": [
+        55.951,
+        -3.189
+      ]
+    }
+  },
+  "US": {
+    "places": {
+      "Statue_of_Liberty": [
+        40.6892,
+        -74.0445
+      ],
+      "Grand_Canyon": [
+        36.059,
+        -112.109
+      ],
+      "Independence_Hall": [
+        39.9489,
+        -75.15
+      ]
+    },
+    "cities": {
+      "New Orleans": [
+        29.951,
+        -90.072
+      ]
+    }
+  },
+  "BR": {
+    "places": {
+      "Christ_the_Redeemer_(statue)": [
+        -22.9519,
+        -43.2105
+      ],
+      "Iguazu_Falls": [
+        -25.695,
+        -54.437
+      ],
+      "Pelourinho": [
+        -12.972,
+        -38.509
+      ]
+    },
+    "cities": {
+      "Rio de Janeiro": [
+        -22.907,
+        -43.173
+      ]
+    }
+  },
+  "IT": {
+    "places": {
+      "Colosseum": [
+        41.8902,
+        12.4922
+      ],
+      "Pompeii": [
+        40.749,
+        14.486
+      ],
+      "Florence_Cathedral": [
+        43.7731,
+        11.256
+      ]
+    },
+    "cities": {
+      "Venedik": [
+        45.438,
+        12.335
+      ]
+    }
+  },
+  "CN": {
+    "places": {
+      "Mutianyu": [
+        40.432,
+        116.57
+      ],
+      "Forbidden_City": [
+        39.9163,
+        116.3972
+      ],
+      "Terracotta_Army": [
+        34.384,
+        109.278
+      ]
+    },
+    "cities": {}
+  },
+  "RU": {
+    "places": {
+      "Red_Square": [
+        55.754,
+        37.62
+      ],
+      "Hermitage_Museum": [
+        59.9398,
+        30.3146
+      ],
+      "Lake_Baikal": [
+        51.858,
+        104.871
+      ]
+    },
+    "cities": {}
+  },
+  "IR": {
+    "places": {
+      "Persepolis": [
+        29.935,
+        52.891
+      ],
+      "Naqsh-e_Jahan_Square": [
+        32.658,
+        51.677
+      ],
+      "Nasir-ol-Molk_Mosque": [
+        29.6086,
+        52.548
+      ]
+    },
+    "cities": {}
+  },
+  "MX": {
+    "places": {
+      "Chichen_Itza": [
+        20.684,
+        -88.568
+      ],
+      "Teotihuacan": [
+        19.692,
+        -98.844
+      ],
+      "Chapultepec_Castle": [
+        19.4204,
+        -99.1819
+      ]
+    },
+    "cities": {}
+  },
+  "ES": {
+    "places": {
+      "Sagrada_Família": [
+        41.4036,
+        2.1744
+      ],
+      "Alhambra": [
+        37.176,
+        -3.588
+      ],
+      "Museo_del_Prado": [
+        40.4138,
+        -3.6921
+      ]
+    },
+    "cities": {}
+  },
+  "EG": {
+    "places": {
+      "Giza_pyramid_complex": [
+        29.979,
+        31.134
+      ],
+      "Karnak": [
+        25.719,
+        32.657
+      ],
+      "Abu_Simbel": [
+        22.337,
+        31.626
+      ]
+    },
+    "cities": {
+      "Ebu Simbel": [
+        22.346,
+        31.616
+      ]
+    }
+  },
+  "GR": {
+    "places": {
+      "Acropolis_of_Athens": [
+        37.9715,
+        23.7257
+      ],
+      "Delphi": [
+        38.482,
+        22.501
+      ],
+      "Meteora": [
+        39.721,
+        21.63
+      ]
+    },
+    "cities": {}
+  },
+  "AE": {
+    "places": {
+      "Sheikh_Zayed_Grand_Mosque": [
+        24.4128,
+        54.475
+      ],
+      "Burj_Khalifa": [
+        25.1972,
+        55.2744
+      ],
+      "Al_Ain_Oasis": [
+        24.217,
+        55.773
+      ]
+    },
+    "cities": {
+      "Dubai": [
+        25.205,
+        55.271
+      ]
+    }
+  },
+  "SA": {
+    "places": {
+      "Hegra": [
+        26.789,
+        37.954
+      ],
+      "At-Turaif_District": [
+        24.733,
+        46.573
+      ],
+      "Al-Balad,_Jeddah": [
+        21.484,
+        39.188
+      ]
+    },
+    "cities": {}
+  },
+  "KZ": {
+    "places": {
+      "Mausoleum_of_Khoja_Ahmed_Yasawi": [
+        43.297,
+        68.271
+      ],
+      "Charyn_National_Park": [
+        43.352,
+        79.079
+      ],
+      "Baiterek": [
+        51.128,
+        71.4305
+      ]
+    },
+    "cities": {}
+  },
+  "NO": {
+    "places": {
+      "Bryggen": [
+        60.397,
+        5.324
+      ],
+      "Geirangerfjord": [
+        62.104,
+        7.102
+      ],
+      "Oslo_Opera_House": [
+        59.9075,
+        10.753
+      ]
+    },
+    "cities": {
+      "Bergen": [
+        60.392,
+        5.324
+      ]
+    }
+  },
+  "RS": {
+    "places": {
+      "Belgrade_Fortress": [
+        44.823,
+        20.45
+      ],
+      "Petrovaradin_Fortress": [
+        45.252,
+        19.862
+      ],
+      "Studenica_Monastery": [
+        43.487,
+        20.532
+      ]
+    },
+    "cities": {}
+  },
+  "KR": {
+    "places": {
+      "Gyeongbokgung": [
+        37.5796,
+        126.977
+      ],
+      "Bulguksa": [
+        35.79,
+        129.332
+      ],
+      "Seongsan_Ilchulbong": [
+        33.459,
+        126.941
+      ]
+    },
+    "cities": {
+      "Seul": [
+        37.566,
+        126.978
+      ]
+    }
+  },
+  "AR": {
+    "places": {
+      "Iguazu_Falls": [
+        -25.683,
+        -54.454
+      ],
+      "Perito_Moreno_Glacier": [
+        -50.474,
+        -73.032
+      ],
+      "Caminito": [
+        -34.6347,
+        -58.363
+      ]
+    },
+    "cities": {}
+  }
+}

@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package logservice;
+
+service LogService {
+  // Tek bir islem kaydi ekler
+  rpc WriteLog (LogRequest) returns (LogReply);
+  // Istatistik dondurur
+  rpc GetStats (StatsRequest) returns (StatsReply);
+}
+
+message LogRequest {
+  string action = 1;   // COUNTRY_QUERY, VISA_QUERY ...
+  string detail = 2;
+  string timestamp = 3;
+}
+
+message LogReply {
+  bool ok = 1;
+  int64 id = 2;
+}
+
+message StatsRequest {}
+
+message StatsReply {
+  int32 total = 1;
+  int32 country_queries = 2;
+  int32 visa_queries = 3;
+  int32 visa_approved = 4;
+  int32 visa_rejected = 5;
+}

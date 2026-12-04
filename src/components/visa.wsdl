@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions name="VisaService"
+  targetNamespace="http://konsolosluk.example/visa"
+  xmlns:tns="http://konsolosluk.example/visa"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/"
+  xmlns="http://schemas.xmlsoap.org/wsdl/">
+
+  <types>
+    <xsd:schema targetNamespace="http://konsolosluk.example/visa" elementFormDefault="qualified">
+      <xsd:element name="CheckVisaRequest">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="passportNo" type="xsd:string"/>
+            <xsd:element name="country" type="xsd:string"/>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="CheckVisaResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="status" type="xsd:string"/>
+            <xsd:element name="message" type="xsd:string"/>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+    </xsd:schema>
+  </types>
+
+  <message name="CheckVisaIn"><part name="parameters" element="tns:CheckVisaRequest"/></message>
+  <message name="CheckVisaOut"><part name="parameters" element="tns:CheckVisaResponse"/></message>
+
+  <portType name="VisaPortType">
+    <operation name="CheckVisa">
+      <input message="tns:CheckVisaIn"/>
+      <output message="tns:CheckVisaOut"/>
+    </operation>
+  </portType>
+
+  <binding name="VisaBinding" type="tns:VisaPortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <operation name="CheckVisa">
+      <soap:operation soapAction="http://konsolosluk.example/visa/CheckVisa"/>
+      <input><soap:body use="literal"/></input>
+      <output><soap:body use="literal"/></output>
+    </operation>
+  </binding>
+
+  <service name="VisaService">
+    <port name="VisaPort" binding="tns:VisaBinding">
+      <soap:address location="http://localhost:8001/visa"/>
+    </port>
+  </service>
+</definitions>

@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ülke Rehberi ve Vize Sorgulama Portalı</title>
+  <script src="/assets/vue.js"></script>
+  <style>
+    :root { --blue:#0057a8; --bg:#f4f7fb; --ok:#1a7f37; --bad:#c62828; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:#1b2733; }
+    header { background:var(--blue); color:#fff; padding:18px 24px; }
+    header h1 { margin:0; font-size:1.3rem; }
+    header small { opacity:.85; }
+    main { max-width:960px; margin:24px auto; padding:0 16px; display:grid; gap:16px; grid-template-columns:1fr 1fr; }
+    @media (max-width:760px){ main{grid-template-columns:1fr;} }
+    .card { background:#fff; border-radius:10px; padding:18px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+    .card.full { grid-column:1/-1; }
+    h2 { margin:0 0 12px; font-size:1.05rem; color:var(--blue); }
+    label { display:block; font-size:.85rem; margin:10px 0 4px; }
+    select, input { width:100%; padding:9px; border:1px solid #c5d0de; border-radius:6px; font-size:1rem; }
+    button { margin-top:12px; background:var(--blue); color:#fff; border:0; padding:10px 16px; border-radius:6px; cursor:pointer; font-size:1rem; }
+    button:disabled { opacity:.5; cursor:default; }
+    .flag { font-size:2.4rem; }
+    dl { display:grid; grid-template-columns:auto 1fr; gap:4px 12px; margin:8px 0 0; }
+    dt { color:#5b6b7c; } dd { margin:0; }
+    .badge { display:inline-block; padding:6px 12px; border-radius:20px; color:#fff; font-weight:600; }
+    .ok { background:var(--ok); } .bad { background:var(--bad); }
+    .err { color:var(--bad); margin-top:10px; }
+    pre { background:#101820; color:#cde; padding:10px; border-radius:6px; overflow:auto; font-size:.75rem; white-space:pre-wrap; word-break:break-all; }
+    table { width:100%; border-collapse:collapse; font-size:.85rem; }
+    th, td { text-align:left; padding:5px 8px; border-bottom:1px solid #e3e9f0; }
+    .stats { display:flex; gap:14px; flex-wrap:wrap; }
+    .stat { background:var(--bg); padding:8px 14px; border-radius:8px; }
+    .stat b { display:block; font-size:1.3rem; color:var(--blue); }
+  </style>
+  <link rel="stylesheet" href="/assets/plan-map/leaflet.css">
+  <link rel="stylesheet" href="/portal.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="nav">
+      <a class="brand" href="#kesfet">◈ Dünya Rehberi</a>
+      <nav aria-label="Ana menü">
+        <a v-for="item in tabs" :key="item.id" :href="'#' + item.id"
+           :aria-current="page === item.id ? 'page' : null">{{ item.label }}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main v-cloak>
+    <template v-if="page === 'kesfet'">
+      <section class="intro">
+        <div><h1>Dünyayı keşfet</h1>
+          <p>Küreyi sürükle, bir ülkeye dokun ve seyahat tarihlerini seç.</p>
+          <button type="button" @click="$refs.explorer.scrollIntoView()">Ülke ara</button>
+        </div>
+        <earth-globe :selected="selected" @select="select($event, true)"></earth-globe>
+      </section>
+      <section class="card map-card" aria-label="Dünya haritası">
+        <div class="map-top"><h2>Dünya haritası</h2><span>{{ places.length }} ülke ve bölge</span></div>
+        <svg v-if="places.length" viewBox="0 0 900 370" aria-label="Seçilebilir dünya haritası">
+          <g class="map-land">
+            <path v-for="(d, i) in background" :key="i" :d="d" class="land-muted"/>
+            <g v-for="place in mappedPlaces" :key="place.code" role="button" tabindex="-1"
+               :aria-label="place.name" :aria-pressed="selected === place.code" class="territory"
+               :class="{ active: selected === place.code }"
+               @click="select(place.code)" @keydown.enter.prevent="select(place.code)"
+               @keydown.space.prevent="select(place.code)">
+              <title>{{ place.name }}</title>
+              <path v-if="place.d" :d="place.d"/>
+              <circle v-else :cx="place.x" :cy="place.y" r="3"/>
+            </g>
+          </g>
+        </svg>
+        <p v-else role="status">{{ catalogError || 'Harita yükleniyor…' }}</p>
+      </section>
+      <aside class="card explorer" ref="explorer">
+        <h2>Ülke incele</h2>
+        <label for="search">Ülke veya bölge ara</label>
+        <input id="search" v-model="query" type="search" placeholder="Ör. Türkiye">
+        <label for="place">Ülke veya bölge seç</label>
+        <select id="place" v-model="selected" @change="select($event.target.value)">
+          <option disabled value="">Seçiniz</option>
+          <option v-for="place in filteredPlaces" :key="place.code" :value="place.code">{{ place.name }}</option>
+        </select>
+        <p v-if="query && !filteredPlaces.length">Sonuç bulunamadı.</p>
+        <div class="country-result" aria-live="polite">
+          <p v-if="countryLoading">Ülke bilgileri yükleniyor…</p>
+          <p v-else-if="countryError" class="err">{{ countryError }}</p>
+          <template v-else-if="info">
+            <span class="flag" aria-hidden="true">{{ info.flag }}</span>
+            <h3>{{ info.name }}</h3>
+            <dl>
+              <dt>Resmî ad</dt><dd>{{ info.official }}</dd>
+              <dt>Başkent</dt><dd>{{ info.capital || '—' }}</dd>
+              <dt>Para birimi</dt><dd>{{ info.currency || '—' }}</dd>
+              <dt>Bölge</dt><dd>{{ info.region || '—' }}</dd>
+              <template v-if="info.population != null">
+                <dt>Nüfus</dt><dd>{{ info.population.toLocaleString('tr-TR') }}</dd>
+              </template>
+            </dl>
+          </template>
+        </div>
+      </aside>
+      <section v-if="selected" class="card full advisory" aria-labelledby="advisory-title">
+        <h2 id="advisory-title">Seyahat güvenliği, sınır ve sağlık · {{ countryName(selected) }}</h2>
+        <p>Kaynakların tavsiyeleri farklı yolcuları hedefleyebilir. Kendi pasaportuna ve güzergâhına uygulanacak koşulları ilgili konsolosluktan doğrula.</p>
+        <p v-if="advisoryLoading" role="status">Resmî kaynaklar kontrol ediliyor…</p>
+        <p v-else-if="advisoryError" role="alert">{{ advisoryError }}</p>
+        <template v-else-if="advisory">
+          <small v-if="advisory.checkedAt && advisory.coverage !== 'unsupported'">Son sorgu: {{ new Date(advisory.checkedAt).toLocaleString('tr-TR') }}</small>
+          <p v-if="advisory.coverage === 'unsupported'">Bu ülke için otomatik kaynak bağlantısı henüz eklenmedi.</p>
+          <p v-else-if="advisory.coverage === 'unavailable'">Resmî kaynaklardan şu anda veri alınamadı.</p>
+          <p v-else-if="advisory.coverage === 'partial'">Kaynakların bir bölümü doğrulanamadı.</p>
+          <div class="sight-grid">
+            <article class="alert-tile">
+              <h3>Güvenlik seviyesi</h3>
+              <span class="alert-level" :class="'level-' + advisory.safety.level">{{ safetyLabels[advisory.safety.level] }}</span>
+              <ul v-if="advisory.sources.length" class="alert-sources">
+                <li v-for="source in advisory.sources" :key="source.id">
+                  <a :href="source.url" target="_blank" rel="noopener noreferrer">{{ source.name }}</a>
+                  <div v-if="source.safety">{{ scopeLabels[source.safety.scope] }} · {{ source.safety.detail }}</div>
+                  <div v-else>{{ source.available ? 'Seviye okunamadı.' : 'Kaynağa erişilemedi.' }}</div>
+                  <small v-if="source.updatedAt">Kaynak tarihi: {{ formatDate(source.updatedAt) }}</small>
+                </li>
+              </ul>
+            </article>
+            <article class="alert-tile">
+              <h3>Sınır geçişleri</h3>
+              <p>Kapıların anlık açık veya kapalı durumu doğrulanamadı.</p>
+              <details v-if="advisory.border.guidance.length">
+                <summary>Kaynakta adı geçen geçişler</summary>
+                <ul class="alert-sources">
+                  <li v-for="crossing in advisory.border.guidance" :key="crossing.url">
+                    <a :href="crossing.url" target="_blank" rel="noopener noreferrer">{{ crossing.name }}</a>
+                    <p v-if="crossing.summary" lang="en">{{ crossing.summary }}</p>
+                  </li>
+                </ul>
+              </details>
+              <a v-else-if="advisory.border.entryUrl" :href="advisory.border.entryUrl" target="_blank" rel="noopener noreferrer">Ülkeye giriş koşulları</a>
+            </article>
+            <article class="alert-tile">
+              <h3>Aşı ve sağlık</h3>
+              <p v-if="advisory.health.summary" lang="en">{{ advisory.health.summary }}</p>
+              <p v-else>Otomatik olarak gösterilebilen aşı koşulu bulunamadı.</p>
+              <ul v-if="advisory.health.entryUrl || advisory.health.healthUrl" class="alert-sources">
+                <li v-if="advisory.health.entryUrl"><a :href="advisory.health.entryUrl" target="_blank" rel="noopener noreferrer">Aşı ve giriş koşulları</a></li>
+                <li v-if="advisory.health.healthUrl"><a :href="advisory.health.healthUrl" target="_blank" rel="noopener noreferrer">Güncel sağlık rehberi</a></li>
+              </ul>
+            </article>
+          </div>
+        </template>
+      </section>
+      <section v-if="info" class="card full travel" ref="travelPanel">
+        <h2>{{ info.name }} gezi rehberi</h2>
+        <p v-if="guideError" role="alert" class="err">{{ guideError }}</p>
+        <div v-if="guide.places?.length" class="sight-grid" :key="selected">
+          <article v-for="([name, city, description, article], i) in guide.places" :key="article" class="sight" :style="{ '--order': i }">
+            <div class="sight-media" :class="'scene-' + i">
+              <img v-if="photos[article] && !failedPhotos[article]" loading="lazy" :src="photos[article].url" :alt="name" @error="failedPhotos[article] = true">
+              <span v-else aria-hidden="true">{{ ['◇', '✦', '◈'][i] }}</span>
+            </div>
+            <div class="sight-copy">
+              <small>{{ city }}</small><h3>{{ name }}</h3><p>{{ description }}</p>
+              <button type="button" class="save-stop" :disabled="planBusy" @click="savePlace(name, article)">Plana ekle</button>
+              <a v-if="photos[article]" :href="photos[article].credit" target="_blank" rel="noopener noreferrer">Görsel ve lisans bilgisi</a>
+            </div>
+          </article>
+        </div>
+        <p v-else>Bu ülke için gezi kartları henüz eklenmedi.</p>
+        <section v-if="guide.dishes?.length" class="event-section cuisine" aria-labelledby="cuisine-title">
+          <h2 id="cuisine-title">Yerel mutfak</h2>
+          <div class="dish-grid">
+            <article v-for="([name, region, description]) in guide.dishes" :key="name" class="dish">
+              <small>{{ region }}</small><h3>{{ name }}</h3><p>{{ description }}</p>
+            </article>
+          </div>
+        </section>
+        <div class="event-section">
+          <h2>Ziyaret tarihleri, etkinlikler ve millî bayramlar</h2>
+          <div class="fields">
+            <div><label for="visit-start">Varış tarihi</label><input id="visit-start" type="date" v-model="visitStart"></div>
+            <div><label for="visit-end">Dönüş tarihi</label><input id="visit-end" type="date" v-model="visitEnd" :min="visitStart"></div>
+          </div>
+          <p v-if="dateError" class="err" role="alert">{{ dateError }}</p>
+          <p v-else-if="!visitStart || !visitEnd">Etkinlikleri görmek için iki tarihi de seç.</p>
+          <p v-else-if="eventNotice" role="status">{{ eventNotice }}</p>
+          <p v-else-if="!matchedEvents.length">{{ (guide.events?.length || annualHolidays.length || guide.recurringFestivals?.length) ? 'Bu tarih aralığıyla çakışan kayıtlı etkinlik yok.' : 'Bu ülke için henüz doğrulanmış etkinlik takvimi eklenmedi.' }}</p>
+          <ul v-else class="events" aria-live="polite">
+            <li v-for="([name, city, start, end, description, source, category]) in matchedEvents" :key="name + start">
+              <small>{{ category ? category + ' · ' + city : city }} · {{ formatDate(start) }}<template v-if="start !== end"> – {{ formatDate(end) }}</template></small>
+              <h3>{{ name }}</h3><p>{{ description }}</p>
+              <a :href="source" target="_blank" rel="noopener noreferrer">{{ category ? "Kaynak" : "Resmî program" }}</a>
+              <button type="button" class="save-stop" :disabled="planBusy" @click="saveEvent(name, city, start)">Plana ekle</button>
+            </li>
+          </ul>
+          <details v-if="guide.events?.length || annualHolidays.length || guide.recurringFestivals?.length" class="calendar-catalog" :open="!visitStart || !visitEnd">
+            <summary>Ülke takvimindeki kayıtlar</summary>
+            <ul class="calendar-list">
+              <li v-for="([name, city, start, end, description, source]) in guide.events || []" :key="name + start">
+                <a :href="source" target="_blank" rel="noopener noreferrer">{{ name }}</a>
+                <span>{{ city }} · {{ formatDate(start) }}<template v-if="start !== end"> – {{ formatDate(end) }}</template></span>
+              </li>
+              <li v-for="([name, city, start, end, description, source]) in annualHolidays" :key="name + start">
+                <a :href="source" target="_blank" rel="noopener noreferrer">{{ name }}</a>
+                <span>Millî bayram · {{ city }} · {{ formatMonthDay(start) }}<template v-if="start !== end"> – {{ formatMonthDay(end) }}</template></span>
+              </li>
+              <li v-for="([name, city, start, end, description, source]) in guide.recurringFestivals || []" :key="name + start">
+                <a :href="source" target="_blank" rel="noopener noreferrer">{{ name }}</a>
+                <span>Her yıl · {{ city }} · {{ formatMonthDay(start) }}<template v-if="start !== end"> – {{ formatMonthDay(end) }}</template></span>
+              </li>
+            </ul>
+          </details>
+          <div v-if="guide.festivalPreviews?.length" class="festival-previews">
+            <h3>Kesin tarihi doğrulanmayan festivaller</h3>
+            <ul class="events">
+              <li v-for="([name, city, season, description, source]) in guide.festivalPreviews" :key="name">
+                <small>{{ city }} · {{ season }}</small>
+                <h3>{{ name }}</h3><p>{{ description }}</p>
+                <a :href="source" target="_blank" rel="noopener noreferrer">Organizatör veya turizm kaynağı</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </template>
+
+    <p v-if="(page === 'kesfet' || page === 'plan') && (planNotice || planner.error)" class="plan-feedback" role="status">
+      {{ planner.error || planNotice }} <a v-if="page === 'kesfet'" href="#plan">Gezi planını aç</a>
+    </p>
+
+    <template v-if="page === 'plan'">
+      <section class="card full">
+        <h1>Gezi planım</h1>
+        <p>Plan bu tarayıcıda saklanır. Duraklara gün ata veya hazır bir rota ekle.</p>
+        <p v-if="!orderedPlan.length">Planın boş. Bir gezi kartından, etkinlikten veya aşağıdaki rotalardan başlayabilirsin.</p>
+        <template v-if="currentPlanDay">
+          <div class="route-toolbar">
+            <label for="plan-day">Gösterilen gün
+              <select id="plan-day" :value="currentPlanDay.key" @change="activePlanDay = $event.target.value">
+                <option v-for="day in planDays" :key="day.key" :value="day.key">{{ day.label }} · {{ day.items.length }} durak</option>
+              </select>
+            </label>
+            <button type="button" class="pdf-download" :disabled="pdfBusy" @click="downloadPlanPdf">{{ pdfBusy ? 'PDF hazırlanıyor…' : 'Tüm planı PDF indir' }}</button>
+          </div>
+          <p v-if="pdfError" role="alert" class="err">{{ pdfError }}</p>
+          <route-map v-if="hasDayLocations" :stops="currentPlanDay.items" :dated="currentPlanDay.key !== 'undated'"></route-map>
+          <p v-if="hasDayLocations" class="map-note">Numaralar listedeki durak sırasını gösterir. Aynı noktadaki durakları görmek için işarete dokun.</p>
+          <p v-else class="map-note">{{ locationStatus === 'loading' ? 'Konumlar yükleniyor…' : locationStatus === 'error' ? 'Harita konumları yüklenemedi.' : 'Bu gruptaki duraklar için belirli bir harita noktası yok.' }}</p>
+          <ul class="plan-list">
+          <li v-for="(item,index) in currentPlanDay.items" :key="item.id" class="plan-stop">
+            <div><small>{{ item.countryName }} · {{ item.detail }}</small><h3>{{ index + 1 }}. {{ item.title }}</h3>
+              <small v-if="locationStatus === 'ready'">{{ item.spot?.label || 'Belirli konum yok' }}</small>
+            </div>
+            <label>Tarih <input type="date" :value="item.date" :disabled="planBusy" @change="changePlanDate(item.id, $event.target.value)"></label>
+            <button class="save-stop" type="button" :disabled="planBusy" @click="removePlanItem(item.id)" :aria-label="item.title + ' kaydını çıkar'">Çıkar</button>
+          </li>
+          </ul>
+        </template>
+      </section>
+      <section class="card full">
+        <h2>Hazır rota önerileri</h2>
+        <div class="sight-grid">
+          <article v-for="route in routes" :key="route.id" class="sight sight-copy">
+            <small>{{ countryName(route.country) }} · {{ route.days.length }} gün</small>
+            <h3>{{ route.title }}</h3>
+            <ol><li v-for="(stops, index) in route.days" :key="index">{{ stops.length ? stops.map(stop => placeTitle(route.country, stop)).join(' · ') : 'Şehirler arası geçiş' }}</li></ol>
+            <button type="button" class="save-stop" :disabled="planBusy" @click="addRoute(route)">Rotayı plana ekle</button>
+          </article>
+        </div>
+      </section>
+    </template>
+
+    <section v-if="page === 'vize'" class="card full visa-card">
+      <h1>Vize sorgulama</h1>
+      <p>Seyahatiniz için hangi hazırlıkları tamamladığınızı ve hangi belgeleri doğrulamanız gerektiğini görün. Eğitim amaçlı sorguda hayalî bir pasaport numarası kullanın.</p>
+      <div v-if="planCountries.length" class="visa-import">
+        <label for="plan-country">Kayıtlı gezi planından aktar</label>
+        <div class="visa-import-controls">
+          <select id="plan-country" :value="importCountry" @change="planCountryChoice = $event.target.value; visaImportNotice = ''">
+            <option disabled value="">Plandan ülke seçin</option>
+            <option v-for="place in planCountries" :key="place.code" :value="place.code">{{ place.name }}</option>
+          </select>
+          <button type="button" :disabled="!importCountry" @click="importPlan">Forma aktar</button>
+        </div>
+        <p v-if="visaImportNotice" role="status">{{ visaImportNotice }}</p>
+      </div>
+      <form @submit.prevent="checkVisa" novalidate>
+        <label for="visa-country">Hedef ülke veya bölge</label>
+        <select id="visa-country" v-model="visaCountry" required>
+          <option disabled value="">Seçiniz</option>
+          <option v-for="place in places" :key="place.code" :value="place.code">{{ place.name }}</option>
+        </select>
+        <p v-if="catalogError" class="err">{{ catalogError }}</p>
+        <div class="fields">
+          <div><label for="nationality">Vatandaşlık</label>
+            <select id="nationality" v-model="application.nationality" required>
+              <option disabled value="">Seçiniz</option>
+              <option v-for="place in places" :key="place.code" :value="place.code">{{ place.name }}</option>
+            </select>
+          </div>
+          <div><label for="purpose">Seyahat amacı</label>
+            <select id="purpose" v-model="application.purpose" required>
+              <option disabled value="">Seçiniz</option>
+              <option v-for="option in purposes" :key="option" :value="option">{{ option }}</option>
+            </select>
+          </div>
+          <div><label for="passport">Hayalî pasaport numarası (7 hane)</label>
+            <input id="passport" v-model="passport" maxlength="7" pattern="[0-9]{7}" placeholder="1234567" inputmode="numeric" required>
+          </div>
+          <div><label for="expiry">Hayalî pasaport geçerlilik tarihi</label>
+            <input id="expiry" type="date" v-model="application.expiry" required>
+          </div>
+          <div><label for="arrival">Varış tarihi</label>
+            <input id="arrival" type="date" v-model="application.arrival" required>
+          </div>
+          <div><label for="departure">Dönüş tarihi</label>
+            <input id="departure" type="date" v-model="application.departure" :min="application.arrival" required>
+          </div>
+          <div><label for="stay">Konaklama planı</label>
+            <select id="stay" v-model="application.stay" required>
+              <option disabled value="">Seçiniz</option>
+              <option v-for="option in stays" :key="option" :value="option">{{ option }}</option>
+              <option v-if="application.purpose === 'Transit'" value="Geceleme yok">Geceleme yok</option>
+            </select>
+          </div>
+        </div>
+        <fieldset>
+          <legend>Hazırlık kontrolü</legend>
+          <label><input type="checkbox" id="funds" v-model="application.funds"> Seyahat masraflarımı karşılayabiliyorum.</label>
+          <label><input type="checkbox" id="insurance" v-model="application.insurance"> Seyahat sağlık sigortasını planladım.</label>
+        </fieldset>
+        <button type="submit" :disabled="visaLoading">{{ visaLoading ? 'Rapor hazırlanıyor…' : 'Hazırlık raporu oluştur' }}</button>
+      </form>
+      <section v-if="visa" class="readiness" aria-labelledby="readiness-title">
+        <h2 ref="reportTitle" id="readiness-title" tabindex="-1">Vize hazırlık raporu</h2>
+        <p v-if="visa.report.days">Planlanan seyahat süresi · {{ visa.report.days }} gün</p>
+        <p class="readiness-summary">
+          <span v-for="(label, status) in readinessLabels" :key="status" :class="'state-' + status">
+            {{ visa.report.items.filter(item => item.status === status).length }} · {{ label }}
+          </span>
+        </p>
+        <ul class="readiness-list">
+          <li v-for="item in visa.report.items" :key="item.title">
+            <div class="readiness-heading"><strong>{{ item.title }}</strong><span :class="'state-' + item.status">{{ readinessLabels[item.status] }}</span></div>
+            <p>{{ item.reason }}</p>
+            <button v-if="item.status === 'missing'" class="field-link" type="button" @click="focusVisaField(item.field)" :aria-label="item.title + ' alanını düzenle'">Düzenle</button>
+            <a v-if="item.source" :href="item.source.url" target="_blank" rel="noopener noreferrer">{{ item.source.label }}</a>
+          </li>
+        </ul>
+        <h3>Eğitim amaçlı vize simülasyonu</h3>
+        <template v-if="visa.simulation">
+          <p><strong>{{ visa.simulation.visa.status === 'ONAYLANDI' ? 'Onaylandı' : 'Reddedildi' }}</strong> · Hayalî pasaport numarasındaki rakamların toplamı {{ visa.simulation.visa.status === 'ONAYLANDI' ? 'çift' : 'tek' }}. Bu sonuç yalnızca örnek SOAP servisinin kuralını gösterir.</p>
+          <details><summary>SOAP XML isteği ve yanıtı</summary>
+            <pre>{{ visa.simulation.xml.request }}</pre>
+            <pre>{{ visa.simulation.xml.response }}</pre>
+          </details>
+        </template>
+        <p v-else>{{ visa.simulationError || 'Simülasyonu çalıştırmak için formdaki zorunlu bilgileri ve tarihleri kontrol edip raporu yeniden oluşturun.' }}</p>
+      </section>
+      <div v-if="visaError" role="alert" class="err">{{ visaError }}</div>
+    </section>
+
+    <section v-if="page === 'istatistik'" class="card full stats-card">
+      <h2>İstatistik ve işlem kayıtları</h2>
+      <button @click="loadStats" style="margin:0 0 12px">Yenile</button>
+      <p v-if="statsError" role="alert" class="err">{{ statsError }}</p>
+      <div class="stats" v-if="stats">
+        <div class="stat"><b>{{ stats.total }}</b>Toplam işlem</div>
+        <div class="stat"><b>{{ stats.country_queries }}</b>Ülke sorgusu</div>
+        <div class="stat"><b>{{ stats.visa_queries }}</b>Vize sorgusu</div>
+        <div class="stat"><b>{{ stats.visa_approved }}</b>Onaylanan</div>
+        <div class="stat"><b>{{ stats.visa_rejected }}</b>Reddedilen</div>
+      </div>
+      <section v-if="stats?.months" class="event-section">
+        <h2>Aylık vize sorguları</h2>
+        <p v-if="!stats.months.length">İlk simülasyon tamamlandığında aylık sayılar burada görünecek.</p>
+        <table v-else><thead><tr><th>Ay</th><th>Sorgu</th><th>Onay</th></tr></thead>
+          <tbody><tr v-for="row in stats.months" :key="row.ay"><td>{{ row.ay }}</td><td>{{ row.toplam }}</td><td>{{ row.onay }}</td></tr></tbody>
+        </table>
+      </section>
+      <table style="margin-top:14px" v-if="logs.length">
+        <tr><th>#</th><th>İşlem</th><th>Detay</th><th>Zaman</th></tr>
+        <tr v-for="l in logs" :key="l.id"><td>{{ l.id }}</td><td>{{ l.action }}</td><td>{{ l.detail }}</td><td>{{ new Date(l.created_at).toLocaleString('tr-TR') }}</td></tr>
+      </table>
+    </section>
+  </main>
+</div>
+
+<script src="/assets/array.js"></script>
+<script src="/assets/geo.js"></script>
+<script src="/assets/topo.js"></script>
+<script src="/globe.js"></script>
+<script src="/planner.js"></script>
+<script src="/assets/plan-map/leaflet.js"></script>
+<script src="/route-map.js"></script>
+<script src="/plan-pdf.js"></script>
+<script src="/portal.js"></script>
+</body>
+</html>
